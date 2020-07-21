@@ -1,8 +1,8 @@
-# Setup
+## Setup
 Steps to run the tests:
 1. ...
 
-# Test Data
+## Test Data
 Data that must exist for the tests to run:
 * ...
 
