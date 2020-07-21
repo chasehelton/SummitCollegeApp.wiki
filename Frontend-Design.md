@@ -4,8 +4,4 @@
 
 
 # Design Decisions
-Color:
-* reason
-
-Font:
-* reason
+...
