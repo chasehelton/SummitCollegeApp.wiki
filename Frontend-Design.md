@@ -1,5 +1,5 @@
 # Wireframes / Paper Prototypes
-< Insert Photo Here >
+< insert screenshot of views here >
 
 # Design Decisions
 Color:
